@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="912421e2-d771-46e2-afca-1f413decd3c7">
+  <producedTypes>
+    <refType typeId="563e466a-d5dd-4cf6-9006-654c4418b3f2" valueTypeId="54b0ff26-e5b5-49d7-9a08-1f99102e5505"/>
+    <listType typeId="543ee01a-adcc-42f1-bfb2-bcbd10c34554" valueTypeId="3b2d3c71-464c-4a79-9d4d-9ceac8c395d0"/>
+    <managerType typeId="4464f431-4304-4ffe-81ac-0c9da2274b00" valueTypeId="caeff836-582f-4fb7-b602-c3b5cdcda6f3"/>
+  </producedTypes>
+  <name>ТипОплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип оплаты</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="b961e9df-0247-4b58-9583-883c34b16dbe">
+    <name>Наличные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наличные</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1e4dd520-c6eb-4591-aa17-bf3d987fd8ee">
+    <name>Безналичные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Безналичные</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

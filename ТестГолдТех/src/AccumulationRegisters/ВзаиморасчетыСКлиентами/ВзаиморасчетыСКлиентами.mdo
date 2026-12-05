@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="84c6b7bc-f587-4530-a4c6-59517bff0a09">
+  <producedTypes>
+    <selectionType typeId="ab8edf29-0b02-4a05-9f70-30433f0317e7" valueTypeId="e22316f5-2f88-4547-b3a4-7e60f2c0ba2e"/>
+    <listType typeId="1c65a94c-4326-457a-9567-48347f6584c1" valueTypeId="6db5effd-4197-4327-934c-fe3b6fe9a759"/>
+    <managerType typeId="d2aca0a9-a319-4abc-af26-a61dc15491bc" valueTypeId="9149f6c6-9e69-4b48-8803-3d3bb4c8c2ee"/>
+    <recordSetType typeId="da4b6ee3-314e-4c59-bb91-a070b7dca54c" valueTypeId="46be06b5-46f2-4480-8e4f-856143acc908"/>
+    <recordKeyType typeId="42227e5e-d9b6-423f-9f1f-93a98296fb29" valueTypeId="deb7f844-9c4b-42d1-8e77-41f973b7b68d"/>
+    <recordType typeId="549d629c-82a2-4117-b59c-91891326a374" valueTypeId="32a54204-50cb-4070-9f21-f0dbae40b043"/>
+  </producedTypes>
+  <name>ВзаиморасчетыСКлиентами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Взаиморасчеты с клиентами</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="12a555a0-f61d-47f6-a567-621577060297">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="292451fb-8a1b-48cc-aff2-6b28b3263741">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>
